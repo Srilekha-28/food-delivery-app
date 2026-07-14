@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="payment-container">
+
+<h1>Payment</h1>
+
+<h2 id="paymentAmount">Total: ₹0</h2>
+
+<h3>Select Payment Method</h3>
+
+<label>
+<input type="radio" name="payment" value="UPI" checked>
+UPI
+</label>
+
+<br><br>
+
+<label>
+<input type="radio" name="payment" value="Card">
+Credit / Debit Card
+</label>
+
+<br><br>
+
+<label>
+<input type="radio" name="payment" value="COD">
+Cash On Delivery
+</label>
+
+<br><br>
+
+<button onclick="payNow()">
+Pay Now
+</button>
+
+</div>
+
+<script src="js/payment.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+@media(max-width:768px){
+
+.nav-links{
+display:none;
+}
+
+.hamburger{
+display:block;
+}
+
+.hero h1{
+font-size:32px;
+}
+
+.search-box input{
+width:250px;
+}
+
+}

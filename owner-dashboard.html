@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Owner Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="dashboard">
+
+  <h1>Restaurant Owner Dashboard</h1>
+
+ <div class="dashboard-cards">
+
+  <div class="card">
+    <h3>📦 Total Orders</h3>
+    <p id="totalOrders">0</p>
+</div>
+
+<div class="card">
+    <h3>✅ Delivered Orders</h3>
+    <p id="deliveredOrders">0</p>
+</div>
+
+<div class="card">
+    <h3>⏳ Pending Orders</h3>
+    <p id="pendingOrders">0</p>
+</div>
+
+<div class="card">
+    <h3>💰 Total Revenue</h3>
+    <p id="totalRevenue">₹0</p>
+</div>
+
+</div>
+   
+  </div>
+
+  <h2>Add Food Item</h2>
+
+<form id="foodForm">
+  <input type="text" id="foodName" placeholder="Food Name" required>
+
+  <input type="number" id="foodPrice" placeholder="Price" required>
+
+  <button type="submit">
+    Add Food
+  </button>
+</form>
+
+<h2>Menu Items</h2>
+<div class="section-box">
+    <div id="menuItems"></div>
+</div>
+
+<h2>Incoming Orders</h2>
+<div class="section-box">
+    <div id="ownerOrders"></div>
+</div>
+</div>
+  <script src="js/owner.js"></script>
+
+</body>
+</html>
